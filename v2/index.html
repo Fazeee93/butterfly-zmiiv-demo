@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="uk"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Butterfly: запис у салон краси, Зміїв</title>
+<meta name="description" content="Салон краси Butterfly у Змієві: манікюр, косметологія, барбер, брови та вії, візаж, подологія. Онлайн-запис, щодня 09:00–18:00.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Nunito+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f4eee6;--wh:#fbf8f3;--ink:#2a211c;--mut:#7a6a5e;--gold:#94712f;--nude:#e5cbbd;--line:#ddd0c2}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}
+body{font:400 17px/1.6 "Nunito Sans",Arial,sans-serif;color:var(--ink);background:var(--bg)}
+img{display:block;max-width:100%;height:auto}a{color:inherit;text-underline-offset:4px}button,input{font:inherit;color:inherit}button{cursor:pointer}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.in{width:min(1180px,100% - 48px);margin:auto}
+h1,h2,h3{font-family:"Playfair Display",Georgia,serif;font-weight:400;line-height:1.1}h2{font-size:clamp(34px,4.2vw,56px)}
+.btn{display:inline-block;background:var(--ink);color:var(--wh);border:0;padding:15px 28px;border-radius:40px;font-weight:600;text-decoration:none}.btn:hover{background:var(--gold)}
+.btn.o{background:none;color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--ink)}.btn.o:hover{background:var(--ink);color:var(--wh)}
+.top{display:flex;align-items:center;gap:26px;padding:16px 0}.top img{width:120px}.top nav{display:flex;gap:24px;margin-left:auto}.top a{text-decoration:none;font-weight:600}.top a:hover{color:var(--gold)}
+.hero{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center;padding:40px 0 100px}
+.hero h1{font-size:clamp(40px,5vw,70px);font-style:italic}.hero p{font-size:19px;color:var(--mut);margin:26px 0 32px;max-width:28em}
+.hp{position:relative}.hp .a{border-radius:300px 300px 8px 8px;overflow:hidden;aspect-ratio:4/5;width:82%;margin-left:auto}.hp .a img{width:100%;height:100%;object-fit:cover}
+.hp .c{position:absolute;left:0;bottom:-30px;width:46%;transform:rotate(-6deg);box-shadow:0 20px 40px #2a211c33;border-radius:6px;overflow:hidden}
+.meta{display:flex;gap:30px;flex-wrap:wrap;margin-top:10px;font-size:15px;color:var(--mut)}.meta b{color:var(--ink);font-size:22px;font-family:"Playfair Display";font-weight:600;display:block}
+/* настрій */
+.mood{background:var(--nude);padding:100px 0}.mg{display:grid;grid-template-columns:1fr 1.1fr;gap:70px;align-items:center}
+.mood p.i{max-width:30em;margin:18px 0 30px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}.chips button{border:1.5px solid #b49a88;background:transparent;padding:10px 18px;border-radius:30px}.chips button:hover{border-color:var(--ink)}.chips [aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:var(--wh)}
+.hand{background:var(--wh);border-radius:10px;padding:40px 30px 30px;box-shadow:0 30px 60px -30px #2a211c55}.hand{overflow:hidden;padding-bottom:0}.hand svg{width:100%;height:auto;display:block}.cap{padding-bottom:26px}
+.nail{transition:fill .6s}.cap{text-align:center;margin-top:16px;font-family:"Playfair Display";font-style:italic;font-size:24px;min-height:36px}
+/* напрямки */
+.dir{padding:100px 0}.dg{display:grid;grid-template-columns:1fr 1fr;gap:0 70px;margin-top:40px}
+.dg>div{display:flex;justify-content:space-between;gap:20px;align-items:baseline;padding:18px 0;border-bottom:1px solid var(--line)}.dg h3{font-size:26px}.dg span{color:var(--mut);text-align:right}
+.strip{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:60px}.strip img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:6px}
+/* бокси */
+.gift{background:var(--ink);color:var(--wh);display:grid;grid-template-columns:1fr 1fr}.gift img{width:100%;height:100%;object-fit:cover;max-height:560px}.gift>div{padding:clamp(34px,6vw,90px);align-self:center}.gift p{color:#cbbcae;margin:18px 0 26px}.gift .btn{background:var(--wh);color:var(--ink)}.gift .btn:hover{background:#d7b878}
+.sums{display:flex;gap:10px;flex-wrap:wrap;margin-top:6px}.sums span{border:1px solid #6d5d50;border-radius:30px;padding:6px 14px;font-size:15px}
+/* запис */
+.bk{padding:100px 0}.bg{display:grid;grid-template-columns:1fr 1fr;gap:10px 70px;margin-top:40px}
+fieldset{border:0;padding:0;margin:0 0 26px;min-width:0}legend,label.t{display:block;padding:0;margin-bottom:10px;font-weight:600}
+input[type=text],input[type=tel]{width:100%;background:var(--wh);border:1.5px solid var(--line);border-radius:8px;padding:13px 14px;margin-top:8px;font-weight:400}
+.chk{display:flex;gap:12px;align-items:flex-start;color:var(--mut);font-size:15px}.chk input{width:20px;height:20px;accent-color:var(--ink);margin-top:2px;flex:none}
+.err{color:#a3341f;font-weight:600;min-height:28px}
+.card{background:var(--wh);max-width:620px;margin:40px auto 0;padding:44px;text-align:center;border-radius:6px;box-shadow:0 30px 60px -30px #2a211c55;position:relative}.card:before{content:"";position:absolute;inset:12px;border:1px solid #e2d3bf;border-radius:4px;pointer-events:none}
+.card img{width:90px;margin:0 auto 16px}.card h3{font-size:34px;font-style:italic;margin-bottom:8px}.card p{color:var(--mut);margin:8px 0}.card .btn{margin-top:18px}
+footer{padding:60px 0 90px;border-top:1px solid var(--line)}footer .in{display:grid;grid-template-columns:1fr 1fr 1fr;gap:30px;color:var(--mut)}footer img{width:140px}
+@media(max-width:900px){.in{width:calc(100% - 36px)}.top nav a:not(:last-child){display:none}.top img{width:96px}.hero,.mg,.dg,.gift,.bg,footer .in{grid-template-columns:minmax(0,1fr)}.hero{gap:50px;padding:20px 0 80px}
+.mood,.dir,.bk{padding:64px 0}.mg{gap:36px}.strip{grid-template-columns:1fr 1fr}.gift img{max-height:360px}.card{padding:34px 24px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style></head><body>
+<header class="in"><div class="top"><img src="img/logo-dark.webp" alt="Butterfly, студія краси"><nav><a href="#mood">Манікюр</a><a href="#dir">Послуги</a><a href="tel:+380984086270">098 408 62 70</a></nav></div>
+<div class="hero"><div><h1>Коли востаннє ви робили щось приємне для себе?</h1><p>Оберіть процедуру, яка давно у вашому списку бажань, а ми подбаємо про все інше. Зміїв, провулок Фортечний, 4.</p><a class="btn" href="#bk">Записатися онлайн</a>
+<div class="meta" style="margin-top:36px"><span><b>4,8</b>на Google Maps</span><span><b>89</b>відгуків</span><span><b>09–18</b>щодня</span></div></div>
+<div class="hp"><div class="a"><img src="img/natural.webp" alt="Натуральні нігті, доглянутий манікюр"></div><div class="c"><img src="img/cert.webp" alt="Подарунковий сертифікат Butterfly на 2000 гривень"></div></div></div></header>
+<main>
+<section class="mood" id="mood"><div class="in mg"><div><h2>Обирай, яка ти сьогодні</h2><p class="i">А майстри відтворять цей настрій на твоїх ручках. Натисни на настрій, щоб побачити відтінок, і одразу запишись на манікюр.</p><div class="chips" id="moods"></div><p style="margin-top:28px"><a class="btn" href="#bk" id="moodgo">Записатися з цим настроєм</a></p></div>
+<div class="hand"><svg viewBox="0 0 500 330" aria-hidden="true"><defs><linearGradient id="gl" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity=".0"/><stop offset=".35" stop-color="#fff" stop-opacity=".55"/><stop offset=".5" stop-color="#fff" stop-opacity="0"/></linearGradient></defs><g id="nails"></g></svg><div class="cap" id="cap" aria-live="polite"></div></div></div></section>
+<section class="dir" id="dir"><div class="in"><h2>Усе в одному салоні</h2><div class="dg" id="dg"></div>
+<div class="strip"><img src="img/nails.webp" alt="Манікюр з покриттям" loading="lazy"><img src="img/cosmo.webp" alt="Апаратна косметологія" loading="lazy"><img src="img/barber.webp" alt="Барбер оформлює бороду" loading="lazy"><img src="img/mani.webp" alt="Майстриня манікюру за роботою" loading="lazy"></div></div></section>
+<section class="gift"><img src="img/box.webp" alt="Таємний бокс із косметикою" loading="lazy"><div><h2>Подарунок, у якому може ховатися ще один</h2><p>Таємні бокси з косметикою для дівчат і чоловіків. Кожен десятий ховає сертифікат Butterfly на всю вартість боксу.</p><div class="sums"><span>500 ₴</span><span>1000 ₴</span><span>1500 ₴</span><span>2000 ₴</span></div><p style="margin-top:26px"><a class="btn" href="https://www.instagram.com/butterfly_beautysalon_zmiev/">Замовити в Direct</a></p></div></section>
+<section class="bk" id="bk"><div class="in"><h2>Запис онлайн</h2><form id="f" novalidate></form><div id="ok" tabindex="-1"></div></div></section></main>
+<footer><div class="in"><img src="img/logo-dark.webp" alt="Butterfly, студія краси"><p>Зміїв, провулок Фортечний, 4<br>Щодня 09:00–18:00</p><p><a href="tel:+380984086270">098 408 62 70</a><br><a href="https://www.instagram.com/butterfly_beautysalon_zmiev/">Instagram</a></p></div></footer>
+<script src="data.js"></script><script>
+const $=s=>document.querySelector(s),D=BF.days(10);
+// настрої: відтінки для демо, справжню палітру підбирає майстер
+const MOODS=[['Ніжна','#efd6cf','Молочно-рожевий, як ранкова кава'],['Натуральна','#e2bfae','Нюд, що просто підкреслює руки'],['Класика','#9b1c25','Червоний, який не виходить з моди'],['Святкова','#5a1427','Глибокий бордо до новорічних свят'],['Смілива','#1f1b1b','Чорний з характером']];
+let mood=0;
+// п’ять мигдалеподібних нігтів
+const N=[[78,95,50,104],[168,42,56,118],[258,26,58,124],[348,44,56,118],[436,112,46,96]];
+$('#nails').innerHTML=`<defs><linearGradient id="sk" x1="0" x2="1"><stop offset="0" stop-color="#d9b29c"/><stop offset=".45" stop-color="#efd3c2"/><stop offset="1" stop-color="#d2a891"/></linearGradient></defs>`+N.map(([x,y,w,h])=>{const fw=w+20;return`<g transform="translate(${x-w/2} ${y})"><rect x="-10" y="${h*.42}" width="${fw}" height="420" rx="${fw/2}" fill="url(#sk)"/><path d="M-4 ${h*.86} C-4 ${h*1.06} ${w+4} ${h*1.06} ${w+4} ${h*.86}" fill="none" stroke="#c99a84" stroke-width="2"/><path class="nail" d="M0 ${h*.8} C0 ${h*1.0} ${w} ${h*1.0} ${w} ${h*.8} L${w} ${h*.4} C${w} ${h*.2} ${w*.64} ${h*.03} ${w/2} 0 C${w*.36} ${h*.03} 0 ${h*.2} 0 ${h*.4} Z"/><path d="M${w*.24} ${h*.78} L${w*.24} ${h*.42} C${w*.24} ${h*.28} ${w*.32} ${h*.16} ${w*.42} ${h*.1}" fill="none" stroke="url(#gl)" stroke-width="${w*.13}" stroke-linecap="round"/></g>`}).join('');
+function paint(){document.querySelectorAll('.nail').forEach(n=>n.setAttribute('fill',MOODS[mood][1]));$('#cap').textContent=MOODS[mood][2];
+ $('#moods').innerHTML=MOODS.map((m,i)=>`<button type="button" data-i="${i}" aria-pressed="${i==mood}">${m[0]}</button>`).join('')}
+$('#moods').onclick=e=>{const b=e.target.closest('button');if(!b)return;mood=+b.dataset.i;paint();$(`#moods [data-i="${mood}"]`).focus({preventScroll:true})};
+// напрямки
+$('#dg').innerHTML=DIRS.map(d=>`<div><h3>${d[0]}</h3><span>${d[1].length?d[1].join(', '):'майстра підбере адміністратор'}</span></div>`).join('');
+// запис
+const S={d:0,m:0,day:D[0].id,t:null,nm:'',tel:'',first:false,mood:null};if(!BF.slots(S.day).length)S.day=D[1].id;
+$('#moodgo').onclick=()=>{S.d=5;S.m=0;S.mood=mood;form()};
+const ch=(k,a,cur)=>`<div class="chips" data-k="${k}">${a.map(x=>`<button type="button" data-v="${x[0]}" aria-pressed="${x[0]==cur}">${x[1]}</button>`).join('')}</div>`;
+function form(){const sl=BF.slots(S.day);if(!sl.includes(S.t))S.t=null;const ms=['Будь-хто вільний',...DIRS[S.d][1]];
+ $('#f').innerHTML=`<div class="bg"><div><fieldset><legend>Послуга</legend>${ch('d',DIRS.map((d,i)=>[i,d[0]]),S.d)}</fieldset>${S.d==5&&S.mood!=null?`<p style="margin:-10px 0 24px;color:var(--mut)">Настрій: ${MOODS[S.mood][0].toLowerCase()}. Відтінок підберете разом з майстром.</p>`:''}<fieldset><legend>Майстер</legend>${ch('m',ms.map((m,i)=>[i,m]),S.m)}</fieldset><fieldset><legend>День</legend>${ch('day',D.filter(d=>BF.slots(d.id).length).slice(0,7).map(d=>[d.id,d.label]),S.day)}</fieldset></div>
+ <div><fieldset><legend>Час</legend>${ch('t',sl.map(x=>[x,x]),S.t)}</fieldset><fieldset><label class="t">Ім’я<input type="text" id="nm" autocomplete="name"></label></fieldset><fieldset><label class="t">Телефон<input type="tel" id="tel" autocomplete="tel" placeholder="0XX XXX XX XX"></label></fieldset>
+ <label class="chk"><input type="checkbox" id="first" ${S.first?'checked':''}> Я тут уперше. Для першого візиту салон бере передплату, щоб закріпити час майстра саме за вами.</label><div class="err" id="err" role="alert"></div><button class="btn">Записатися</button></div></div>`;
+ for(const k of['nm','tel']){$('#'+k).value=S[k];$('#'+k).oninput=e=>S[k]=e.target.value}$('#first').onchange=e=>S.first=e.target.checked}
+$('#f').onclick=e=>{const b=e.target.closest('[data-v]');if(!b)return;const k=b.parentNode.dataset.k;S[k]=k=='day'||k=='t'?b.dataset.v:+b.dataset.v;if(k=='d'){S.m=0;if(S.d!=5)S.mood=null}form();$(`#f [data-k="${k}"] [data-v="${b.dataset.v}"]`)?.focus({preventScroll:true})};
+$('#f').onsubmit=e=>{e.preventDefault();const er=!S.t?['Оберіть час.','[data-k=t] button']:!S.nm.trim()?['Напишіть ім’я.','#nm']:!BF.phone(S.tel)?['Перевірте телефон: потрібно 10 цифр, наприклад 098 408 62 70.','#tel']:null;if(er){$('#err').textContent=er[0];$(er[1])?.focus();return}
+ const ms=['будь-хто вільний',...DIRS[S.d][1]];$('#f').hidden=true;$('#ok').innerHTML=`<div class="card"><img src="img/mark-dark.webp" alt=""><h3>Чекаємо вас</h3><p>${DIRS[S.d][0]}${S.mood!=null&&S.d==5?', настрій «'+MOODS[S.mood][0].toLowerCase()+'»':''}</p><p>${D.find(d=>d.id==S.day).full}, ${S.t}. Майстер: ${ms[S.m]}.</p><p>Запис ${BF.code()}</p><p style="font-size:14px">${S.first?'Адміністратор надішле умови передплати. ':''}Це демо, запис нікуди не надіслано. У робочій версії він одразу прийде адміністратору в Telegram.</p><button class="btn o" id="ed">Змінити</button></div>`;
+ $('#ed').onclick=()=>{$('#ok').innerHTML='';$('#f').hidden=false};$('#ok').focus()};
+paint();form();
+</script></body></html>
